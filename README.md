@@ -23,3 +23,11 @@ Please independently assess the source snapshot and release evidence, verify the
 The archive contains build/install logs and binaries that may reveal local build paths or publisher metadata. A high-confidence credential scan found no private key, cloud key, or access token; the private-key marker in one test is synthetic.
 
 **Release status:** V120 remains BLOCKED until an independent reviewer completes and documents the review. No external review result is claimed by this repository.
+
+## Local static security scan
+
+- Ruff 0.17.3 scanned 190 Python files: 37 Bandit-compatible `S`-rule hits and 325 default-rule lint findings. These are scanner findings, not confirmed vulnerabilities; subprocess and path-resolution warnings need contextual review.
+- An explicit source sweep found no `eval`, `exec`, `pickle.load`, unsafe `yaml.load`, `shell=True`, disabled TLS verification, or `os.system` usage.
+- A high-confidence credential-pattern scan found no AWS/GitHub/OpenAI token patterns. The sole private-key marker is a synthetic redaction-test fixture.
+- No dependency manifest was found and `pip-audit` is unavailable; third-party dependency vulnerability auditing was not performed.
+- Full machine-readable report: `HELIX-Studio-V120-security-scan.json`.

@@ -1,0 +1,329 @@
+{
+  "schema": 1,
+  "version": "120.0.0",
+  "scan_time_utc": "2026-12-01T20:33:10.668+01:00",
+  "repository_head": "b2a6920c7c921aa52b58931a726766f56b2695ed",
+  "working_tree_changed_paths": 40,
+  "scanner": {
+    "name": "Ruff",
+    "version": "ruff 0.17.3",
+    "security_rules": "S (Bandit-compatible Ruff rules)",
+    "bandit_available": false,
+    "semgrep_available": false,
+    "pip_audit_available": false
+  },
+  "scope": {
+    "python_files": 190,
+    "dependencies_manifest_found": false,
+    "test_files_included_in_ruff_counts": true
+  },
+  "ruff_default_rules": {
+    "findings": 325,
+    "affected_files": 148,
+    "rule_counts": {
+      "SIM117": 5,
+      "I001": 149,
+      "F401": 48,
+      "UP017": 25,
+      "C408": 7,
+      "C405": 1,
+      "PLW1510": 2,
+      "BLE001": 40,
+      "PERF102": 2,
+      "B008": 1,
+      "F823": 3,
+      "F821": 1,
+      "FURB167": 11,
+      "SIM114": 1,
+      "UP031": 3,
+      "TRY004": 7,
+      "SIM905": 1,
+      "SIM102": 1,
+      "PLW0602": 11,
+      "PLC0206": 2,
+      "F841": 1,
+      "F811": 1,
+      "S112": 1,
+      "UP035": 1
+    }
+  },
+  "ruff_security_rules": {
+    "findings": 37,
+    "rule_counts": {
+      "S603": 19,
+      "S310": 3,
+      "S101": 3,
+      "S607": 9,
+      "S105": 2,
+      "S112": 1
+    },
+    "items": [
+      {
+        "code": "S603",
+        "file": "bridge17.py",
+        "line": 71,
+        "message": "`subprocess` call: check for execution of untrusted input"
+      },
+      {
+        "code": "S603",
+        "file": "compiler26.py",
+        "line": 34,
+        "message": "`subprocess` call: check for execution of untrusted input"
+      },
+      {
+        "code": "S310",
+        "file": "connected18.py",
+        "line": 26,
+        "message": "Audit URL open for permitted schemes. Allowing use of `file:` or custom schemes is often unexpected."
+      },
+      {
+        "code": "S603",
+        "file": "connected48.py",
+        "line": 18,
+        "message": "`subprocess` call: check for execution of untrusted input"
+      },
+      {
+        "code": "S101",
+        "file": "dashboard.py",
+        "line": 340,
+        "message": "Use of `assert` detected"
+      },
+      {
+        "code": "S603",
+        "file": "dashboard_actions.py",
+        "line": 126,
+        "message": "`subprocess` call: check for execution of untrusted input"
+      },
+      {
+        "code": "S603",
+        "file": "dashboard_integration_actions.py",
+        "line": 233,
+        "message": "`subprocess` call: check for execution of untrusted input"
+      },
+      {
+        "code": "S603",
+        "file": "dashboard_overview.py",
+        "line": 97,
+        "message": "`subprocess` call: check for execution of untrusted input"
+      },
+      {
+        "code": "S607",
+        "file": "dashboard_overview.py",
+        "line": 97,
+        "message": "Starting a process with a partial executable path"
+      },
+      {
+        "code": "S603",
+        "file": "debugger32.py",
+        "line": 20,
+        "message": "`subprocess` call: check for execution of untrusted input"
+      },
+      {
+        "code": "S603",
+        "file": "debugger32.py",
+        "line": 23,
+        "message": "`subprocess` call: check for execution of untrusted input"
+      },
+      {
+        "code": "S603",
+        "file": "debugger33.py",
+        "line": 10,
+        "message": "`subprocess` call: check for execution of untrusted input"
+      },
+      {
+        "code": "S603",
+        "file": "debugger35.py",
+        "line": 23,
+        "message": "`subprocess` call: check for execution of untrusted input"
+      },
+      {
+        "code": "S101",
+        "file": "diagnostics.py",
+        "line": 9,
+        "message": "Use of `assert` detected"
+      },
+      {
+        "code": "S101",
+        "file": "diagnostics.py",
+        "line": 10,
+        "message": "Use of `assert` detected"
+      },
+      {
+        "code": "S607",
+        "file": "package86_90.py",
+        "line": 101,
+        "message": "Starting a process with a partial executable path"
+      },
+      {
+        "code": "S603",
+        "file": "package86_90.py",
+        "line": 122,
+        "message": "`subprocess` call: check for execution of untrusted input"
+      },
+      {
+        "code": "S607",
+        "file": "package86_90.py",
+        "line": 122,
+        "message": "Starting a process with a partial executable path"
+      },
+      {
+        "code": "S603",
+        "file": "package86_90.py",
+        "line": 130,
+        "message": "`subprocess` call: check for execution of untrusted input"
+      },
+      {
+        "code": "S607",
+        "file": "package86_90.py",
+        "line": 130,
+        "message": "Starting a process with a partial executable path"
+      },
+      {
+        "code": "S607",
+        "file": "package86_90.py",
+        "line": 144,
+        "message": "Starting a process with a partial executable path"
+      },
+      {
+        "code": "S603",
+        "file": "package86_90.py",
+        "line": 146,
+        "message": "`subprocess` call: check for execution of untrusted input"
+      },
+      {
+        "code": "S607",
+        "file": "package86_90.py",
+        "line": 146,
+        "message": "Starting a process with a partial executable path"
+      },
+      {
+        "code": "S603",
+        "file": "platform8.py",
+        "line": 23,
+        "message": "`subprocess` call: check for execution of untrusted input"
+      },
+      {
+        "code": "S603",
+        "file": "professional50.py",
+        "line": 107,
+        "message": "`subprocess` call: check for execution of untrusted input"
+      },
+      {
+        "code": "S603",
+        "file": "professional50.py",
+        "line": 118,
+        "message": "`subprocess` call: check for execution of untrusted input"
+      },
+      {
+        "code": "S603",
+        "file": "quality46.py",
+        "line": 63,
+        "message": "`subprocess` call: check for execution of untrusted input"
+      },
+      {
+        "code": "S607",
+        "file": "roadmap71_80.py",
+        "line": 74,
+        "message": "Starting a process with a partial executable path"
+      },
+      {
+        "code": "S607",
+        "file": "roadmap71_80.py",
+        "line": 78,
+        "message": "Starting a process with a partial executable path"
+      },
+      {
+        "code": "S603",
+        "file": "roadmap71_80.py",
+        "line": 101,
+        "message": "`subprocess` call: check for execution of untrusted input"
+      },
+      {
+        "code": "S607",
+        "file": "roadmap71_80.py",
+        "line": 101,
+        "message": "Starting a process with a partial executable path"
+      },
+      {
+        "code": "S310",
+        "file": "test_bridge17.py",
+        "line": 15,
+        "message": "Audit URL open for permitted schemes. Allowing use of `file:` or custom schemes is often unexpected."
+      },
+      {
+        "code": "S105",
+        "file": "test_credential_vault47.py",
+        "line": 12,
+        "message": "Possible hardcoded password assigned to: \"secret\""
+      },
+      {
+        "code": "S603",
+        "file": "test_debugger32.py",
+        "line": 22,
+        "message": "`subprocess` call: check for execution of untrusted input"
+      },
+      {
+        "code": "S112",
+        "file": "test_debugger36.py",
+        "line": 43,
+        "message": "`try`-`except`-`continue` detected, consider logging the exception"
+      },
+      {
+        "code": "S105",
+        "file": "test_security_center.py",
+        "line": 15,
+        "message": "Possible hardcoded password assigned to: \"secret\""
+      },
+      {
+        "code": "S310",
+        "file": "update_channels66.py",
+        "line": 90,
+        "message": "Audit URL open for permitted schemes. Allowing use of `file:` or custom schemes is often unexpected."
+      }
+    ]
+  },
+  "high_risk_construct_scan": {
+    "patterns": [
+      "eval_call",
+      "exec_call",
+      "pickle_load",
+      "unsafe_yaml_load",
+      "shell_true",
+      "tls_verify_disabled",
+      "os_system"
+    ],
+    "match_counts": {
+      "eval_call": 0,
+      "exec_call": 0,
+      "pickle_load": 0,
+      "unsafe_yaml_load": 0,
+      "shell_true": 0,
+      "tls_verify_disabled": 0,
+      "os_system": 0
+    },
+    "matches": []
+  },
+  "credential_pattern_scan": {
+    "match_counts": {
+      "pem_private_key_marker": 1,
+      "aws_access_key": 0,
+      "github_token": 0,
+      "openai_key": 0
+    },
+    "files": {
+      "pem_private_key_marker": [
+        "test_diagnostic_export68.py"
+      ],
+      "aws_access_key": [],
+      "github_token": [],
+      "openai_key": []
+    },
+    "note": "Only the synthetic private-key marker in a redaction test is present; no AWS, GitHub, or OpenAI token pattern found."
+  },
+  "assessment": "Ruff S603/S607 findings are static warnings, not confirmed vulnerabilities, and require contextual review of their subprocess and executable-path handling. No shell=True construct was found by the explicit pattern sweep; this does not prove every process argument is safe. S310 hits include fixed loopback API and HTTPS update fetching; S105 hits are test fixtures. No dependency vulnerability audit was run because no dependency manifest or pip-audit tool is present.",
+  "release_state": {
+    "external_review": "PENDING",
+    "release_approved": false,
+    "status": "BLOCKED"
+  }
+}
