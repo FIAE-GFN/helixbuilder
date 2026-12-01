@@ -1,0 +1,44 @@
+{
+  "schema": 1,
+  "version": "120.0.0",
+  "verified_at": "2026-12-01T19:27:11.5501586Z",
+  "checks": {
+    "installer_authenticode": {
+      "status": "Valid",
+      "message": "Signature verified.",
+      "signer_subject": "CN=LERNWERK Local Code Signing",
+      "signer_issuer": "CN=LERNWERK Local Code Signing",
+      "signer_thumbprint": "582548B804ACCF14C5D7BE41493A067C761571E1",
+      "timestamp_subject": "CN=DigiCert SHA256 RSA4096 Timestamp Responder 2026 1, O=\"DigiCert, Inc.\", C=US",
+      "timestamp_issuer": "CN=DigiCert Trusted G4 TimeStamping RSA4096 SHA256 2025 CA1, O=\"DigiCert, Inc.\", C=US"
+    },
+    "app_exe_authenticode": {
+      "status": "Valid",
+      "message": "Signature verified.",
+      "signer_subject": "CN=LERNWERK Local Code Signing",
+      "signer_issuer": "CN=LERNWERK Local Code Signing",
+      "signer_thumbprint": "582548B804ACCF14C5D7BE41493A067C761571E1",
+      "timestamp_subject": "CN=DigiCert SHA256 RSA4096 Timestamp Responder 2026 1, O=\"DigiCert, Inc.\", C=US"
+    },
+    "app_zip_authenticode": {
+      "status": "NOT_APPLICABLE",
+      "message": "ZIP container is not a PE Authenticode target; use the release SHA-256 manifest for container integrity.",
+      "note": "ZIP container is not Authenticode-signed; integrity is covered by SHA-256 manifest.",
+      "windows_api_status": "UnknownError"
+    },
+    "app_exe_inside_zip": {
+      "path": "HELIX-Studio/HELIX-Studio.exe",
+      "sha256": "B38870875A2919F4A485DF6AEC1B37BD3F32FDAA8A2B9DB0767392C094623879",
+      "loose_exe_sha256": "B38870875A2919F4A485DF6AEC1B37BD3F32FDAA8A2B9DB0767392C094623879",
+      "matches_signed_exe": true
+    },
+    "release_sha256_manifest": {
+      "entries": 2,
+      "zip_sha256": "13E2AD9BFB5E037FBEE7121A49C840F44B3A72E0618468F756444B1D7E94236B",
+      "installer_sha256": "9129FA36D8D661B868A5689A75C5B8459BBE6A071C34DBAEF3FA14FB1C46A121"
+    }
+  },
+  "scope": "Local Windows Authenticode and archive-content verification; signer identity is self-issued and trust may depend on local certificate installation. This is not an independent external review or malware analysis.",
+  "external_review": "NOT_PERFORMED",
+  "release_approved": false
+}

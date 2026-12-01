@@ -1,0 +1,85 @@
+{
+  "schema": 1,
+  "version": "120.0.0",
+  "status": "PASS",
+  "verifier": "HELIX Studio professional50.verify_update_manifest",
+  "review_package": "C:\\Helix-Builder\\HELIX-Studio\\release-validation\\d9d02111-3f79-488a-9788-4b745419b880\\external-review-v120-source-23757e4bb66845b1886b6cd5d6dc3fd6.zip",
+  "review_package_sha256": "04A1490456CD9232B3E0F64AA68574A6B310D6C287973CA8A757C13F420E2228",
+  "verified_counts": {
+    "release_evidence": 53,
+    "source_files": 202,
+    "review_manifest": 1,
+    "total": 258,
+    "release_sha256_manifest_artifacts": 2
+  },
+  "batches": [
+    {
+      "batch": 1,
+      "files": 20,
+      "status": "READY"
+    },
+    {
+      "batch": 2,
+      "files": 20,
+      "status": "READY"
+    },
+    {
+      "batch": 3,
+      "files": 20,
+      "status": "READY"
+    },
+    {
+      "batch": 4,
+      "files": 20,
+      "status": "READY"
+    },
+    {
+      "batch": 5,
+      "files": 20,
+      "status": "READY"
+    },
+    {
+      "batch": 6,
+      "files": 20,
+      "status": "READY"
+    },
+    {
+      "batch": 7,
+      "files": 20,
+      "status": "READY"
+    },
+    {
+      "batch": 8,
+      "files": 20,
+      "status": "READY"
+    },
+    {
+      "batch": 9,
+      "files": 20,
+      "status": "READY"
+    },
+    {
+      "batch": 10,
+      "files": 20,
+      "status": "READY"
+    },
+    {
+      "batch": 11,
+      "files": 20,
+      "status": "READY"
+    },
+    {
+      "batch": 12,
+      "files": 20,
+      "status": "READY"
+    },
+    {
+      "batch": 13,
+      "files": 18,
+      "status": "READY"
+    }
+  ],
+  "scope": "Local manifest and SHA-256 verification only. This is not an independent external review, signature trust-chain review, or release approval.",
+  "external_review": "NOT_PERFORMED",
+  "release_approved": false
+}
